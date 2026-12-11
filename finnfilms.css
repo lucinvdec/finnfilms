@@ -1,0 +1,129 @@
+@font-face {
+    font-family: 'DBAdman';
+    src: url('https://dl.dropbox.com/scl/fi/3al2nfear9v63c6skn459/DB-Adman-X.ttf?rlkey=x0c9pysrekycz3w3joy2x7psq&st=xlufpc0p&dl=0') format('truetype');
+}
+
+.cyvrpmainbox {
+  width: 80%;
+  min-width: 430px;
+  background:#fff;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 50px 3.5vw;
+  color: #000;
+  font-size: min(22px,1.5vw);
+  line-height: 1.2;
+  font-family: 'DBAdman';
+}
+
+.cyvrpheader {
+  display:flex;
+  justify-content: space-between;
+  font-family: Gupter;
+  font-size: max(9px,1vw);
+  line-height: 1.6;
+}
+
+.cyvrpheaderlt {
+  box-sizing: border-box;
+  padding-right: 15px;
+}
+
+.cyvrpheaderct {
+  box-sizing: border-box;
+  padding: 0px 15px;
+}
+
+.cyvrpheaderrt {
+  box-sizing: border-box;
+  padding-left: 15px;
+}
+
+.cyvrpline {
+  border: 2px solid #000;
+  margin-bottom: -3px;
+}
+
+.cyvrpline2 {
+  width: 100%;
+  border-top: 1px solid #c1c1c1;
+  margin: 20px 0px;
+}
+
+.cyvrpline3 {
+  border: 2px solid #000;
+  margin-bottom: 20px;
+}
+
+.cyvrptopic {
+  font-family: Manufacturing Consent;
+  text-align: center;
+  font-size:min(114px, 5.5vw);
+  line-height: 1.6;
+  margin-bottom: -8px;
+  user-select: none;
+  pointer-events: none;
+}
+
+.cyvrpsubtopic {
+  font-family: Gupter;
+  font-size:min(32px, 1.2vw);
+  font-weight: 600;
+}
+
+.cyvrpcontentbox {
+  display:flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.cyvrpvotepic {
+  width: 49%;
+  aspect-ratio: 0.696/1;
+  box-sizing: border-box;
+  border: 1px solid #000;
+}
+
+.cyvrp3pic {
+  width: 49%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cyvrpmovie3pic {
+  width: 100%;
+  height: 32%;
+  border: 1px solid #000;
+}
+
+.cyvrpmoviename {
+  font-size: min(25px, 1.7vw);
+  line-height: 1.6;
+  font-weight: 600;
+  box-sizing: border-box;
+  padding: 0px 5px;
+  border-bottom: 1px solid #000;
+  margin-bottom: 15px;
+}
+
+.cyvrp2pic {
+  display:flex;
+  gap: 5px;
+  justify-content: space-between;
+}
+
+.cyvrpmovie2pic {
+  width: 50%;
+  aspect-ratio: 16/9;
+  border: 1px solid #000;
+}
+
+.cyvrptextbox {
+  letter-spacing: 0.1px;
+  box-sizing: border-box;
+  text-align: justify;
+  margin: auto;
+  margin-top:15px;
+}
